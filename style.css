@@ -90,6 +90,8 @@ section{position:relative;padding:clamp(80px,11vw,150px) var(--pad);scroll-margi
 /* stand */
 .stand{background:var(--violet);display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
 .stand h2{color:var(--gold);text-shadow:4px 4px 0 var(--ink);font-size:clamp(1.9rem,5vw,4.2rem);margin:0 0 18px -.3em}
+.stand-art{grid-column:2;grid-row:1/span 2;width:100%;max-width:640px;height:auto;margin:auto;filter:drop-shadow(12px 12px 0 var(--ink));animation:hover-stand 4s ease-in-out infinite alternate}
+@keyframes hover-stand{to{translate:0 -18px}}
 .stats{margin-top:28px;border-top:3px solid var(--ink)}
 .stats div{display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid var(--ink);padding:8px 0}
 .stats dt{font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:.9rem}
@@ -165,6 +167,7 @@ section{position:relative;padding:clamp(80px,11vw,150px) var(--pad);scroll-margi
 @media (max-width:900px){
   .cards{grid-template-columns:repeat(2,1fr);gap:14px}
   .stand{grid-template-columns:1fr}
+  .stand-art{grid-column:auto;grid-row:auto}
   .story ol{grid-template-columns:repeat(2,1fr)}
   .story ol li:nth-child(even){translate:none}
   .panels figure{grid-column:span 3}
