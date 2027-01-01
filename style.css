@@ -133,6 +133,13 @@ section{position:relative;padding:clamp(80px,11vw,150px) var(--pad);scroll-margi
 
 /* faith */
 .faith{background:linear-gradient(#fff6de,#f3d9a4);color:#2a1c0c;text-align:center}
+.faith{position:relative;overflow:hidden;isolation:isolate}
+.faith{padding-top:390px}
+.glory{position:absolute;z-index:-1;top:-244px;left:50%;translate:-50%;width:1100px;height:1100px;max-width:none;pointer-events:none;-webkit-mask:radial-gradient(closest-side at 50% 41%,#000 25%,transparent 95%);mask:radial-gradient(closest-side at 50% 41%,#000 25%,transparent 95%)}
+.glory .rays{fill:#ffd23f;opacity:.45;animation:glory 120s linear infinite}
+.glory .ink{fill:#2a1c0c;opacity:.4}
+.glory .cross{fill:#2a1c0c;stroke:#ffd23f;stroke-width:8;paint-order:stroke;filter:drop-shadow(0 0 14px #fff)}
+@keyframes glory{to{transform:rotate(360deg)}}
 .faith h2{font:400 clamp(3rem,10vw,9rem)/1 var(--serif);margin-bottom:34px}
 .faith blockquote{font:italic 400 clamp(1.5rem,3.4vw,2.6rem)/1.3 var(--serif);max-width:28ch;margin:0 auto 30px}
 .faith cite{display:block;font:700 .85rem var(--body);letter-spacing:.14em;text-transform:uppercase;margin-top:16px}
