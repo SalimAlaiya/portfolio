@@ -134,8 +134,9 @@ section{position:relative;padding:clamp(80px,11vw,150px) var(--pad);scroll-margi
 /* faith */
 .faith{background:linear-gradient(#fff6de,#f3d9a4);color:#2a1c0c;text-align:center}
 .faith{position:relative;overflow:hidden;isolation:isolate}
-.faith{padding-top:390px}
-.glory{position:absolute;z-index:-1;top:-244px;left:50%;translate:-50%;width:1100px;height:1100px;max-width:none;pointer-events:none;-webkit-mask:radial-gradient(closest-side at 50% 41%,#000 25%,transparent 95%);mask:radial-gradient(closest-side at 50% 41%,#000 25%,transparent 95%)}
+.faith{padding-top:630px}
+.lord{position:absolute;z-index:-1;top:180px;left:50%;translate:-52%;height:430px;width:auto;max-width:none;filter:drop-shadow(0 0 18px #fff) drop-shadow(8px 8px 0 #2a1c0c40);-webkit-mask:linear-gradient(#000 78%,transparent);mask:linear-gradient(#000 78%,transparent)}
+.glory{position:absolute;z-index:-1;top:-154px;left:50%;translate:-50%;width:1100px;height:1100px;max-width:none;pointer-events:none;-webkit-mask:radial-gradient(closest-side at 50% 41%,#000 25%,transparent 95%);mask:radial-gradient(closest-side at 50% 41%,#000 25%,transparent 95%)}
 .glory .rays{fill:#ffd23f;opacity:.45;animation:glory 120s linear infinite}
 .glory .ink{fill:#2a1c0c;opacity:.4}
 .glory .cross{fill:#2a1c0c;stroke:#ffd23f;stroke-width:8;paint-order:stroke;filter:drop-shadow(0 0 14px #fff)}
